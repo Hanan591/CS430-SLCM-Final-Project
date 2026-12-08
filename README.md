@@ -1,8 +1,8 @@
 # CS430 Final Project – SLCM Utility Payment Hardship
 
-**Author:** Hanan Mohamed  
-**University:** Bellarmine University  
-**Course:** CS430 – Machine Learning
+Hanan Mohamed  
+Bellarmine University  
+CS430 – Machine Learning
 
 ## Research Question
 
@@ -43,6 +43,3 @@ Income sources and employment status were the most important predictors of utili
 
 The model has limited predictive ability and identifies existing utility hardship rather than future hardship. It should not be used to automatically approve or deny financial assistance.
 
-## AI-Use Statement
-
-ChatGPT was used to assist with research question development, code generation, debugging, model selection, interpretation of results, and report organization. The code was executed in Google Colab, and the findings were based on the actual model outputs.
