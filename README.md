@@ -43,3 +43,7 @@ Income sources and employment status were the most important predictors of utili
 
 The model has limited predictive ability and identifies existing utility hardship rather than future hardship. It should not be used to automatically approve or deny financial assistance.
 
+AI-Use Statement
+
+ChatGPT was used to assist with research question development, model selection, interpretation of results,n. The code was executed in Google Colab, and the findings were based on the resulting model outputs.
+
